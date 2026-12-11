@@ -1,5 +1,5 @@
 For anyone still interested in this project.
-I have moved it to [github.com/stxlogic/sfm](https://www.github.com/stxlogic/sfm)s
+I have moved it to [github.com/stxlogic/sfm](https://www.github.com/stxlogic/sfm)
 
 # Electron File Manager for Linux
 
